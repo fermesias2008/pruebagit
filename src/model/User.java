@@ -55,7 +55,7 @@ public class User {
     public void setTotalComprado(double totalComprado) {
         this.totalComprado = totalComprado;
     }
-
+    @Override
     public String toString() {
         return "Nombre: " + nombreCompleto + 
                "\nDocumento: " + documento +
